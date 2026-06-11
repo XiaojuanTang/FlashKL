@@ -8,7 +8,6 @@
 
 | 文件 | 说明 |
 |---|---|
-| `FlashKL.md` | 算法推导、公式、伪代码 |
 | `naive.py` | $O(L^2)$ 朴素实现（reference） |
 | `flashkl_pytorch.py` | FlashKL one-pass tiled 实现（PyTorch） |
 | `run_tests.py` | 正确性验证（数学推导 fp64 + 算法对比 fp32） |

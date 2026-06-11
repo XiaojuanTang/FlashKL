@@ -2,7 +2,7 @@
 
 > Like Flash Attention, but for KL loss — one-pass, $O(L)$ memory, no $L \times L$ materialization.
 
-详细算法推导见 [FlashKL.md](https://zhuanlan.zhihu.com/p/2048512989352010720)
+详细算法推导见 [FlashKL](https://zhuanlan.zhihu.com/p/2048512989352010720)
 
 ## 文件说明
 
